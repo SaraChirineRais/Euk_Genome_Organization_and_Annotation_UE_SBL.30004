@@ -1,0 +1,46 @@
+# A tibble: 6 × 13
+  ofID     pgID interpChr interpOrd pgRepID genome     og flag   
+  <chr>   <dbl> <chr>         <dbl> <chr>   <chr>   <dbl> <chr>  
+1 4_27206     1 ChrC              1 4_27206 TAIR10  25228 PASS   
+2 2_28773     1 ChrC              1 4_27206 Etna_2  25228 PASS   
+3 3_27822     1 ChrC              1 4_27206 Kar_1   25228 PASS   
+4 2_28900     1 ChrC              1 4_27206 Etna_2  25228 array  
+5 0_1879      1 ChrC              1 4_27206 Altai_5 42069 NSOrtho
+6 0_196       1 ChrC              1 4_27206 Altai_5 36092 NSOrtho
+  id              chr         start    end   ord
+  <chr>           <chr>       <dbl>  <dbl> <dbl>
+1 ATCG00020       ChrC          382   1444     1
+2 ATEtna2-CG10040 ChrC         8581  12640     4
+3 ATKar1-CG10040  ChrC         6475   7537     4
+4 ATEtna2-CG11310 ChrC       357090 361151   131
+5 ALT0032951      ptg000528l  23399  24461 34644
+6 ALT0028351      ptg000079l  39707  40769 27996
+[1] "Altai_5" "Are_6"   "Etna_2"  "Kar_1"   "TAIR10" 
+# A tibble: 6 × 3
+   pgID genome  copies
+  <dbl> <chr>    <int>
+1     1 Altai_5     18
+2     1 Are_6        0
+3     1 Etna_2       2
+4     1 Kar_1        1
+5     1 TAIR10       1
+6     2 Altai_5     25
+# A tibble: 3 × 2
+  category               n
+  <chr>              <int>
+1 accession_specific  3696
+2 accessory           7451
+3 core               23260
+# A tibble: 5 × 2
+  genome  unique_genes
+  <chr>          <int>
+1 Altai_5        32017
+2 Are_6          28339
+3 Etna_2         29074
+4 Kar_1          27787
+5 TAIR10         27416
+# A tibble: 2 × 2
+  gene_set                              entries
+  <chr>                                   <int>
+1 All recorded genes                       1416
+2 Syntenic + array genes (PASS + array)     604

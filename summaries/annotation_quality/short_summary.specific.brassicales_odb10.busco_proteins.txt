@@ -1,0 +1,18 @@
+# BUSCO version is: 5.4.2 
+# The lineage dataset is: brassicales_odb10 (Creation date: 2024-01-08, number of genomes: 10, number of BUSCOs: 4596)
+# Summarized benchmarking in BUSCO notation for file /data/users/srais/genome_annotation_course/output/MAKER/final/assembly.all.maker.proteins.fasta.renamed.longest.fasta
+# BUSCO was run in mode: proteins
+
+	***** Results: *****
+
+	C:94.9%[S:93.4%,D:1.5%],F:0.5%,M:4.6%,n:4596	   
+	4361	Complete BUSCOs (C)			   
+	4293	Complete and single-copy BUSCOs (S)	   
+	68	Complete and duplicated BUSCOs (D)	   
+	24	Fragmented BUSCOs (F)			   
+	211	Missing BUSCOs (M)			   
+	4596	Total BUSCO groups searched		   
+
+Dependencies and versions:
+	hmmsearch: 3.3
+	busco: 5.4.2

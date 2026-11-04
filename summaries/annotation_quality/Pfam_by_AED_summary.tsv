@@ -1,0 +1,4 @@
+Group	Total_proteins	Proteins_with_Pfam	Percent_with_Pfam
+All retained proteins	45524	37112	81.52183463667517
+High AED (> 0.5)	2265	1526	67.37306843267108
+Low AED (<= 0.5)	43259	35586	82.26265054670704
