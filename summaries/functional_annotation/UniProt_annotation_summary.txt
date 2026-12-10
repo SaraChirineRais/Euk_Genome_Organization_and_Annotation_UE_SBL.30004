@@ -1,0 +1,17 @@
+UniProt annotation summary
+Date: 2026-11-11
+
+Protein input: /data/users/srais/genome_annotation_course/output/MAKER/final/assembly.all.maker.proteins.fasta.renamed.filtered.fasta
+BLAST best hits: /data/users/srais/genome_annotation_course/output/comparisons/blastp_uniprot.besthits.tsv
+UniProt reference: /data/courses/genome_annotation_resources/2026/data/uniprot_renamed/uniprot_viridiplantae_reviewed.fa
+
+Total filtered proteins: 45524
+Proteins with a UniProt BLAST hit: 36730
+Proteins without a UniProt BLAST hit: 8794
+Percentage with a UniProt BLAST hit: 80.68%
+
+Protein output: /data/users/srais/genome_annotation_course/output/comparisons/maker_proteins.filtered.Uniprot.fasta
+Gene output: /data/users/srais/genome_annotation_course/output/comparisons/filtered.genes.Uniprot.gff3
+
+BLAST matches suggest possible functions; they do not validate them.
+Description transfer should also be checked in the output files.

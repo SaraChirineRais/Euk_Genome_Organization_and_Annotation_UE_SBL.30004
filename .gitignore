@@ -4,3 +4,5 @@ output/
 results/
 *.ctl
 
+/course_material/
+/scripts/summarize_excel_results.R

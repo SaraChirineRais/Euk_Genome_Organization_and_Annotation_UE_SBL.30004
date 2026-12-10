@@ -1,0 +1,12 @@
+GENESPACE presence-frequency summary
+Genomes: Altai_5, Are_6, Etna_2, Kar_1, TAIR10
+Unit: positional pan-gene entry (pgID), not individual gene.
+Input filter: interpOrd is not missing, as in the course script.
+Presence: at least one valid recorded gene ID in a genome.
+Gene flags: all recorded flags retained after the position filter.
+Accession-specific: present in one of the five genomes, not necessarily Altai_5.
+Accessory: present in two to four genomes.
+Core: present in all five genomes.
+Zero-presence entries omitted from the figure: 0
+Non-detection does not by itself demonstrate biological absence.
+Input file: /data/users/srais/genome_annotation_course/output/comparisons/GENESPACE/GENESPACE_5genomes/pangenes/TAIR10_pangenes.txt.gz
